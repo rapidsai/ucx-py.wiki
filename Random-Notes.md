@@ -4,7 +4,7 @@ Welcome to the ucx-py wiki!
 
 ## UCX_MEMTYPE_CACHE
 
-UCX Memory optimization [known issues](https://github.com/openucx/ucx/wiki/NVIDIA-GPU-Support#known-issues).  UCX-PY regularly sets this to `n`
+UCX Memory optimization [known issues](https://github.com/openucx/ucx/wiki/NVIDIA-GPU-Support#known-issues).  UCX-PY regularly sets this to `n` -- toggles whether UCX library intercepts cu*alloc* calls.
 > UCX_MEMTYPE_CACHE=n
 
 ## UCX_RNDV_SCHEME
