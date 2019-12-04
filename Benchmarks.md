@@ -134,6 +134,7 @@ Eight GPUs
 ==========
 
 UCX
+---
 
 > UCX_SOCKADDR_TLS_PRIORITY=sockcm UCX_TLS=tcp,cuda_copy,cuda_ipc,sockcm python local_cudf_merge.py -p ucx -d 0,1,2,3,4,5,6,7
 
