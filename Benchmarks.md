@@ -128,7 +128,8 @@ Total time  | 69.61 s
 (03,01)     | 45.98 MB/s 46.76 MB/s 47.54 MB/s (1.40 GB)
 (03,02)     | 43.86 MB/s 51.91 MB/s 81.22 MB/s (3.80 GB)
 ```
-</details
+</details>
+
 
 Eight GPUs
 ==========
