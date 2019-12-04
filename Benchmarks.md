@@ -1,3 +1,6 @@
+Two GPUS
+========
+
 UCX
 
 ```
@@ -53,6 +56,7 @@ Total time  | 52.97 s
 </details>
 
 Four GPUs on a DGX1
+===================
 
 UCX
 
@@ -127,6 +131,7 @@ Total time  | 69.61 s
 </details
 
 Eight GPUs
+==========
 
 UCX
 
