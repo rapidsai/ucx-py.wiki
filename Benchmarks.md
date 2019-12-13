@@ -399,9 +399,9 @@ Ignore-size | 1.05 MB
 Protocol    | ucx
 Device(s)   | 0,1,2,3,4,5,6,7
 ==========================
-Total time  | 28.27 s
-Total time  | 28.54 s
-Total time  | 28.79 s
+Total time  | 11.34 s
+Total time  | 10.43 s
+Total time  | 10.47 s
 ==========================
 
 ```
