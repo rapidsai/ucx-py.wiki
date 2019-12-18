@@ -1,4 +1,4 @@
-## Dask + cuDF + UCX MErge Benchmarking
+## Dask + cuDF + UCX Merge Benchmarking
 
 #### 2 GPUs
 
